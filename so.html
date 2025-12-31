@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SocialOne – Login & Signup</title>
+<style>
+body{
+margin:0; font-family:Arial, sans-serif; background:#f2f5f9;
+display:flex; justify-content:center; align-items:center; height:100vh;
+}
+.container{
+background:#fff; width:360px; padding:25px; border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+h1{ text-align:center; color:#1e90ff; margin-bottom:5px; }
+p{ text-align:center; color:#555; font-size:14px; }
+input{
+width:100%; padding:12px; margin:10px 0;
+border-radius:8px; border:1px solid #ccc; font-size:14px;
+}
+button{
+width:100%; padding:12px; background:#1e90ff; color:#fff;
+border:none; border-radius:8px; font-size:16px; cursor:pointer;
+}
+button:hover{ background:#187bcd; }
+.link{
+text-align:center; margin-top:15px; font-size:14px;
+}
+.link a{ color:#1e90ff; text-decoration:none; cursor:pointer; }
+.hidden{ display:none; }
+</style>
+</head>
+<body>
+
+
+<div class="container">
+<h1>SocialOne</h1>
+<p>Control‑based, Privacy‑first Social Platform</p>
+
+
+<!-- LOGIN -->
+<div id="loginBox">
+<input type="text" placeholder="Mobile Number" />
+<input type="text" placeholder="Enter OTP" />
+<button>Login</button>
+<div class="link">New user? <a onclick="showSignup()">Create account</a></div>
+</div>
+
+
+<!-- SIGNUP -->
+<div id="signupBox" class="hidden">
+<input type="text" placeholder="Mobile Number" />
+<input type="text" placeholder="Enter OTP" />
+<input type="text" placeholder="Full Name" />
+<input type="text" placeholder="Username" />
+<button>Create Account</button>
+<div class="link">Already have an account? <a onclick="showLogin()">Login</a></div>
+</div>
+</div>
+
+
+<script>
+function showSignup(){
+document.getElementById('loginBox').classList.add('hidden');
+document.getElementById('signupBox').classList.remove('hidden');
+}
+function showLogin(){
+document.getElementById('signupBox').classList.add('hidden');
+document.getElementById('loginBox').classList.remove('hidden');
+}
+</script>
+
+
+</body>
+</html>
